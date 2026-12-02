@@ -11,7 +11,7 @@ Pod::Spec.new do |spec|
   spec.swift_version          = '5'
   spec.summary                = 'A wrapper around the Stripe SDK for Primer.'
   spec.homepage               = 'https://github.com/primer-io/primer-stripe-sdk-ios'
-  spec.license                = { :type => 'MIT', :file => 'LICENSE' }
+  spec.license                = { :type => 'MIT', :file => 'LICENCE' }
   spec.author                 = { 'Primer DX Team' => 'dx@primer.io' }
   spec.platform               = :ios, '13.0'
   spec.ios.deployment_target  = '13.0'
