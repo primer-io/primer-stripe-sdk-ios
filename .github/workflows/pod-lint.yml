@@ -32,5 +32,3 @@ jobs:
         run: |
           set -eo pipefail
           pod lib lint --allow-warnings --swift-version=${{ matrix.version }} --analyze
-        env:
-          COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
